@@ -1,3 +1,4 @@
 .env
 # Pengaturan Claude Code pribadi
 .claude/settings.local.json
+.DS_Store
